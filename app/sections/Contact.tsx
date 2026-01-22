@@ -49,15 +49,9 @@ const Contact: React.FC = () => {
         <p className="my-12 text-center w-full text-lg lg:text-xl font-bold uppercase">
           Marque jà a sua consulta...
         </p>
-        <div className="grid grid-cols-1 lg:grid-cols-4 gap-8">
-          {/* left */}
-          <div className="lg:col-span-2 max-w-screen lg:w-full lg:mb-20">
-            <ContactForm />
-          </div>
-          {/* right */}
-          <div className="lg:col-span-2 w-full h-full ">
-            <div>
-              <div className="flex flex-col justify-start  lg:ml-16 lg:mt-20 p-3">
+        
+             <div className="flex flex-col items-center justify-center -ml-4 lg:my-12 p-3">
+              <div>
                 <div className="flex my-3">
                   <div className="rounded-full border-[1px] border-cyan-700 p-3 cursor-pointer hover:scale-105 ease-in duration-300 m-2">
                     <a href="mailto:martaguimaraes@gmail.com" target="_blank">
@@ -99,11 +93,10 @@ const Contact: React.FC = () => {
                       <p>@martaguimaraes.psi</p>
                     </a>
                   </div>
-                </div>
+              </div>
               </div>
             </div>
-          </div>
-        </div>
+         
       </motion.div>
     </div>
   );
